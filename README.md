@@ -1,6 +1,15 @@
 <div align="center">
 
-<img src="./images/hero2.gif" alt="banner" width="100%"/>
+<table>
+  <tr>
+    <td width="100%" valign="bottom">
+      <img src="./images/banner3.gif" alt="banner" width="560"/>
+    </td>
+    <td valign="bottom" width="140">
+      <img src="./images/cat-small.gif" alt="cat" width="130"/>
+    </td>
+  </tr>
+</table>
 
 # Joel Angel Ocaño Oré
 
