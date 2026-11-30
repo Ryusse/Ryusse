@@ -77,12 +77,12 @@ Currently focused on **React Native + Expo**, **TypeScript** and **.NET** backen
 
 ## Selected work
 
-| Project | What | Stack |
-|---|---|---|
-| [**Socios Touring**](https://apps.apple.com/pe/app/socios-touring/id6797575508) · [Play Store](https://play.google.com/store/apps/details?id=pe.touring.socios) | App de socios Touring: beneficios, cuotas, tiempo real | React Native, Expo, WebSockets |
-| [**redprop-v2**](https://github.com/Ryusse/redprop-v2) · [live](https://redprop.vercel.app/) | Plataforma inmobiliaria | TypeScript, Tailwind |
-| [**collection-libraries-vanilla**](https://github.com/Ryusse/collection-libraries-vanilla) | UI en vanilla JS, librería de componentes | JavaScript |
-| [**study-planner**](https://github.com/Ryusse/study-planner) | Planificador de estudios | Kotlin |
+| Project | What | Stack | Links |
+|---|---|---|---|
+| **Socios Touring** | App de socios Touring: beneficios, cuotas, tiempo real | React Native, Expo, WebSockets | [App Store](https://apps.apple.com/pe/app/socios-touring/id6797575508) · [Play Store](https://play.google.com/store/apps/details?id=pe.touring.socios) |
+| **redprop-v2** | Plataforma inmobiliaria | TypeScript, Tailwind | [Repo](https://github.com/Ryusse/redprop-v2) · [Live](https://redprop.vercel.app/) |
+| **collection-libraries-vanilla** | UI en vanilla JS, librería de componentes | JavaScript | [Repo](https://github.com/Ryusse/collection-libraries-vanilla) |
+| **study-planner** | Planificador de estudios | Kotlin | [Repo](https://github.com/Ryusse/study-planner) |
 
 ## GitHub stats
 
