@@ -15,8 +15,8 @@
 
 **Mobile & Frontend Developer · UI/UX** · Lima, Perú 🇵🇪
 
-Building production apps with React Native, React and .NET —
-currently at [Touring y Automóvil Club del Perú](https://www.touring.org.pe/) shipping **Socios Touring** to the App Store & Play Store.
+Building production apps with React Native, React and .NET,
+currently at [Touring y Automóvil Club del Perú](https://www.touring.org.pe/) shipping **Socios Touring** to the [App Store](https://apps.apple.com/pe/app/socios-touring/id6797575508) & [Play Store](https://play.google.com/store/apps/details?id=pe.touring.socios).
 
 [Website](https://joelocano.stellarway.net/) · [LinkedIn](https://www.linkedin.com/in/joel-angel-oca%C3%B1o-or%C3%A9-9a52b5202/) · [Dribbble](https://dribbble.com/joelocano) · [Email](mailto:joelangelocano@gmail.com)
 
@@ -26,7 +26,7 @@ currently at [Touring y Automóvil Club del Perú](https://www.touring.org.pe/) 
 
 ## About
 
-Frontend and mobile developer with **5+ years** building web and native products — from real-estate platforms and admin panels to apps with **10k+ installs**. I care about clean architecture, design systems and shipping with AI-assisted workflows (SDD, Claude Code, Playwright E2E).
+Frontend and mobile developer with **5+ years** building web and native products, from real-estate platforms and admin panels to apps with **10k+ installs**. I care about clean architecture, design systems and shipping with AI-assisted workflows (SDD, Claude Code, Playwright E2E).
 
 Currently focused on **React Native + Expo**, **TypeScript** and **.NET** backends.
 
@@ -34,18 +34,18 @@ Currently focused on **React Native + Expo**, **TypeScript** and **.NET** backen
 
 | Role | Company | Period |
 |---|---|---|
-| **Mobile Developer** · React Native, Expo, .NET, SQL Server | Touring y Automóvil Club del Perú | Jan 2026 — Present |
-| **Frontend Developer** · TypeScript, Tailwind — Redprop | Foo Talent Group | Nov 2025 — Dec 2025 |
-| **Full Stack Developer** · PHP, Vite, Sass, admin dashboards | Darwin Now | Oct 2024 — Dec 2025 |
-| **UI/UX Designer** · research, IA, design tokens | No Country | Aug 2024 — Oct 2024 |
-| **Frontend Developer (React)** · Next.js, TypeScript | No Country | May 2024 — Jun 2024 |
-| **Frontend Developer** · Next.js, web design | Search Rebel LLC | Jan 2023 — May 2023 |
-| **Frontend Developer** · Angular, web design | WI ESTATE | Feb 2022 — Jan 2023 |
+| **Mobile Developer** · React Native, Expo, .NET, SQL Server | Touring y Automóvil Club del Perú | Jan 2026 - Present |
+| **Frontend Developer** · TypeScript, Tailwind (Redprop) | Foo Talent Group | Nov 2025 - Dec 2025 |
+| **Full Stack Developer** · PHP, Vite, Sass, admin dashboards | Darwin Now | Oct 2024 - Dec 2025 |
+| **UI/UX Designer** · research, IA, design tokens | No Country | Aug 2024 - Oct 2024 |
+| **Frontend Developer (React)** · Next.js, TypeScript | No Country | May 2024 - Jun 2024 |
+| **Frontend Developer** · Next.js, web design | Search Rebel LLC | Jan 2023 - May 2023 |
+| **Frontend Developer** · Angular, web design | WI ESTATE | Feb 2022 - Jan 2023 |
 
 <details>
 <summary><b>Highlights in current role</b></summary>
 
-- Built **Socios Touring** (React Native + Expo: Android, iOS, Web) with Clean Architecture, Material 3 and native modules (Swift/Kotlin) — published on App Store & Play Store
+- Built **Socios Touring** (React Native + Expo: Android, iOS, Web) with Clean Architecture, Material 3 and native modules (Swift/Kotlin), published on [App Store](https://apps.apple.com/pe/app/socios-touring/id6797575508) and [Play Store](https://play.google.com/store/apps/details?id=pe.touring.socios)
 - Real-time comms via **WebSockets** (benefits, memberships, fees)
 - Migrated legacy **MVC .NET → REST API** under Clean Architecture (3 core flows)
 - Connected **Touricamp** reservations/payments with internal **Sigat** + Payload CMS on Next.js
@@ -79,9 +79,9 @@ Currently focused on **React Native + Expo**, **TypeScript** and **.NET** backen
 
 | Project | What | Stack |
 |---|---|---|
-| [**Socios Touring**](https://play.google.com/store/apps/details?id=pe.touring.socios) | App de socios Touring — beneficios, cuotas, tiempo real | React Native, Expo, WebSockets |
+| [**Socios Touring**](https://apps.apple.com/pe/app/socios-touring/id6797575508) · [Play Store](https://play.google.com/store/apps/details?id=pe.touring.socios) | App de socios Touring: beneficios, cuotas, tiempo real | React Native, Expo, WebSockets |
 | [**redprop-v2**](https://github.com/Ryusse/redprop-v2) · [live](https://redprop.vercel.app/) | Plataforma inmobiliaria | TypeScript, Tailwind |
-| [**collection-libraries-vanilla**](https://github.com/Ryusse/collection-libraries-vanilla) | UI en vanilla JS — librería de componentes | JavaScript |
+| [**collection-libraries-vanilla**](https://github.com/Ryusse/collection-libraries-vanilla) | UI en vanilla JS, librería de componentes | JavaScript |
 | [**study-planner**](https://github.com/Ryusse/study-planner) | Planificador de estudios | Kotlin |
 
 ## GitHub stats
@@ -102,6 +102,6 @@ Currently focused on **React Native + Expo**, **TypeScript** and **.NET** backen
 
 <div align="center">
 
-**Open to interesting mobile & frontend work** — [let's talk](mailto:joelangelocano@gmail.com)
+**Open to interesting mobile & frontend work**, [let's talk](mailto:joelangelocano@gmail.com)
 
 </div>
