@@ -26,7 +26,7 @@ currently at [Touring y Automóvil Club del Perú](https://www.touring.org.pe/) 
 
 ## About
 
-Full Stack and Mobile developer with **5+ years of experience in React** and shipping production applications across **Web, Android, and iOS** — from cross-platform and native mobile apps (**10k+ installs**) to scalable REST APIs, real-time backends, and admin platforms.
+Full Stack and Mobile developer with **5+ years of experience in React** and shipping production applications across **Web, Android, and iOS**, from cross-platform and native mobile apps (**10k+ installs**) to scalable REST APIs, real-time backends, and admin platforms.
 
 I focus on **Clean Architecture**, high-performance **React / React Native** interfaces, reliable backends, and AI-assisted delivery workflows (Spec-Driven Development, Playwright E2E).
 
@@ -110,6 +110,6 @@ I focus on **Clean Architecture**, high-performance **React / React Native** int
 
 <div align="center">
 
-**Open to Full Stack, React & Mobile projects (Android · iOS · Web)** — [let's talk](mailto:joelangelocano@gmail.com)
+**Open to Full Stack, React & Mobile projects (Android · iOS · Web)**, [let's talk](mailto:joelangelocano@gmail.com)
 
 </div>
