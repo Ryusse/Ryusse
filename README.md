@@ -13,9 +13,9 @@
 
 # Joel Angel Ocaño Oré
 
-**Full Stack & Mobile Developer · Android · iOS · .NET** · Lima, Perú 🇵🇪
+**Full Stack & Mobile Developer · React (5+ yrs) · Android · iOS · .NET** · Lima, Peru 🇵🇪
 
-Building end-to-end mobile and web products with **React Native, Kotlin, Swift, TypeScript & .NET**,
+Building end-to-end web and mobile products with **React, React Native, Kotlin, Swift, TypeScript & .NET**,
 currently at [Touring y Automóvil Club del Perú](https://www.touring.org.pe/) shipping **Socios Touring** to the [App Store](https://apps.apple.com/pe/app/socios-touring/id6797575508) & [Play Store](https://play.google.com/store/apps/details?id=pe.touring.socios).
 
 [Website](https://joelocano.stellarway.net/) · [LinkedIn](https://www.linkedin.com/in/joel-angel-oca%C3%B1o-or%C3%A9-9a52b5202/) · [Dribbble](https://dribbble.com/joelocano) · [Email](mailto:joelangelocano@gmail.com)
@@ -26,15 +26,15 @@ currently at [Touring y Automóvil Club del Perú](https://www.touring.org.pe/) 
 
 ## About
 
-Full Stack and Mobile developer with **5+ years** shipping production applications across **Android, iOS, and Web** — from native and cross-platform mobile apps (**10k+ installs**) to REST APIs, real-time backends, and admin platforms.
+Full Stack and Mobile developer with **5+ years of experience in React** and shipping production applications across **Web, Android, and iOS** — from cross-platform and native mobile apps (**10k+ installs**) to scalable REST APIs, real-time backends, and admin platforms.
 
-I focus on **Clean Architecture**, scalable APIs, maintainable UI systems, and AI-assisted delivery workflows (Spec-Driven Development, Playwright E2E).
+I focus on **Clean Architecture**, high-performance **React / React Native** interfaces, reliable backends, and AI-assisted delivery workflows (Spec-Driven Development, Playwright E2E).
 
 ## What I Build
 
+- **Frontend & React Ecosystem (5+ yrs):** Scalable web apps in **React, Next.js & TypeScript**, reusable design systems (**Figma / Tailwind**), state management, and automated **Playwright E2E** testing.
 - **Mobile Engineering (Android & iOS):** Production apps in **React Native + Expo** with native modules (**Kotlin / Swift**), manual & store release pipelines (Google Play & App Store).
 - **Backend & Cloud:** REST APIs & Clean Architecture in **.NET**, **Node.js**, and **PHP**, real-time **WebSockets**, **SQL Server / PostgreSQL**, and cloud deployments (**Railway / Docker**).
-- **Frontend & Quality:** Web platforms in **React / Next.js / TypeScript**, design systems in **Figma / Tailwind**, and automated **Playwright E2E** testing.
 
 ## Experience
 
@@ -89,10 +89,10 @@ I focus on **Clean Architecture**, scalable APIs, maintainable UI systems, and A
 
 | Project | What | Stack | Links |
 |---|---|---|---|
-| **Socios Touring** | App de socios Touring: beneficios, cuotas, tiempo real | React Native, Expo, Swift, Kotlin, WebSockets | [App Store](https://apps.apple.com/pe/app/socios-touring/id6797575508) · [Play Store](https://play.google.com/store/apps/details?id=pe.touring.socios) |
-| **redprop-v2** | Plataforma inmobiliaria | TypeScript, Tailwind | [Repo](https://github.com/Ryusse/redprop-v2) · [Live](https://redprop.vercel.app/) |
-| **collection-libraries-vanilla** | UI en vanilla JS, librería de componentes | JavaScript | [Repo](https://github.com/Ryusse/collection-libraries-vanilla) |
-| **study-planner** | Planificador de estudios | Kotlin | [Repo](https://github.com/Ryusse/study-planner) |
+| **Socios Touring** | Touring members app: benefits, fees, real-time updates | React Native, Expo, Swift, Kotlin, WebSockets | [App Store](https://apps.apple.com/pe/app/socios-touring/id6797575508) · [Play Store](https://play.google.com/store/apps/details?id=pe.touring.socios) |
+| **redprop-v2** | Real estate platform | React, TypeScript, Tailwind | [Repo](https://github.com/Ryusse/redprop-v2) · [Live](https://redprop.vercel.app/) |
+| **collection-libraries-vanilla** | Vanilla JS UI & component library | JavaScript | [Repo](https://github.com/Ryusse/collection-libraries-vanilla) |
+| **study-planner** | Study planner app | Kotlin | [Repo](https://github.com/Ryusse/study-planner) |
 
 ## GitHub stats
 
@@ -110,6 +110,6 @@ I focus on **Clean Architecture**, scalable APIs, maintainable UI systems, and A
 
 <div align="center">
 
-**Open to Full Stack & Mobile projects (Android · iOS · Backend)** — [let's talk](mailto:joelangelocano@gmail.com)
+**Open to Full Stack, React & Mobile projects (Android · iOS · Web)** — [let's talk](mailto:joelangelocano@gmail.com)
 
 </div>
